@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ladie Ramos RMT — 20 Premium Color Schemes</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#1A1845;
+  --ink2:#2D2B6B;
+  --ink3:#3E3C8A;
+  --beige:#F5F0E8;
+  --beige2:#EDE6D6;
+  --beige3:#D4C9B0;
+  --gold:#C9A84C;
+  --gold2:#E2C97E;
+  --gold3:#F5EDD0;
+  --white:#FFFFFF;
+}
+body{background:#E8E3D8;font-family:'Inter',sans-serif;padding:48px 24px}
+.page-header{text-align:center;margin-bottom:56px}
+.page-header h1{font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.page-header p{font-size:11px;color:#888;letter-spacing:.12em;text-transform:uppercase}
+.divider{width:40px;height:1px;background:var(--gold);margin:14px auto 0}
+.wrap{max-width:900px;margin:0 auto 64px}
+.tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#999;margin-bottom:10px}
+.card{border-radius:16px;overflow:hidden}
+
+/* reusable copy classes */
+.eyebrow{font-size:10px;letter-spacing:.26em;text-transform:uppercase;margin-bottom:18px;font-family:'Inter',sans-serif}
+.headline{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:300;line-height:1.08;margin-bottom:16px}
+.headline.lg{font-size:52px}
+.body-copy{font-size:13px;line-height:1.72;margin-bottom:28px;font-family:'Inter',sans-serif}
+.btns{display:flex;gap:12px}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:38px;line-height:1}
+.stat-l{font-size:10px;letter-spacing:.08em;margin-top:3px;font-family:'Inter',sans-serif}
+
+/* button tokens — colour varies per scheme via inline overrides */
+.btn{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:3px;display:inline-block;font-family:'Inter',sans-serif;cursor:pointer}
+.btn-outline{font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:3px;display:inline-block;font-family:'Inter',sans-serif}
+
+/* nav shared */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 36px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.1em}
+.links{display:flex;gap:22px}
+.nl{font-size:11px;font-family:'Inter',sans-serif}
+
+/* stat row */
+.stat-row{display:flex}
+.stat-row .sc{flex:1;text-align:center;padding:20px 0}
+
+/* stat col */
+.stat-col{display:flex;flex-direction:column;justify-content:center;gap:0}
+.stat-col .si{padding:16px 0}
+
+
+/* ============================================================
+   P01 — Deep ink · warm gold2 accents · beige text
+   ============================================================ */
+.p01{background:var(--ink)}
+.p01 .nav{border-bottom:1px solid rgba(226,201,126,.1)}
+.p01 .logo{color:var(--beige)}
+.p01 .logo em{font-style:normal;color:var(--gold2)}
+.p01 .nl{color:rgba(245,240,232,.3)}
+.p01-btn-a{background:var(--gold2);color:var(--ink)}
+.p01-btn-b{border:1px solid rgba(226,201,126,.35);color:var(--gold2)}
+.p01 .eyebrow{color:var(--gold2)}
+.p01 .headline{color:var(--beige)}
+.p01 .body-copy{color:rgba(245,240,232,.45);max-width:460px}
+.p01-body{padding:56px 44px 0;display:flex;flex-direction:column}
+.p01-stats{display:flex;border-top:1px solid rgba(226,201,126,.12);margin-top:44px}
+.p01-stats .sc{border-right:1px solid rgba(226,201,126,.1)}
+.p01-stats .sc:last-child{border-right:none}
+.p01 .stat-n{color:var(--gold2)}
+.p01 .stat-l{color:rgba(245,240,232,.3)}
+
+/* ============================================================
+   P02 — Warm cream (gold3) hero · ink nav · ink stats
+   ============================================================ */
+.p02{background:var(--gold3)}
+.p02 .nav{background:var(--ink);border-bottom:none}
+.p02 .logo{color:var(--beige)}
+.p02 .logo em{font-style:normal;color:var(--gold2)}
+.p02 .nl{color:rgba(245,240,232,.35)}
+.p02-btn-a{background:var(--ink);color:var(--gold2)}
+.p02-btn-b{border:1px solid rgba(26,24,69,.25);color:var(--ink2)}
+.p02 .eyebrow{color:var(--gold)}
+.p02 .headline{color:var(--ink)}
+.p02 .body-copy{color:rgba(45,43,107,.65);max-width:460px}
+.p02-body{padding:60px 44px 0;display:flex;flex-direction:column;align-items:flex-start}
+.p02-stats{display:flex;background:var(--ink);margin-top:48px}
+.p02-stats .sc{border-right:1px solid rgba(201,168,76,.1)}
+.p02-stats .sc:last-child{border-right:none}
+.p02 .stat-n{color:var(--gold2)}
+.p02 .stat-l{color:rgba(245,240,232,.3)}
+
+/* ============================================================
+   P03 — White bg · ink2 nav · gold border accents
+   ============================================================ */
+.p03{background:var(--white)}
+.p03 .nav{background:var(--ink2)}
+.p03 .logo{color:var(--gold)}
+.p03 .nl{color:rgba(245,240,232,.3)}
+.p03-btn-a{background:var(--gold);color:var(--ink)}
+.p03-btn-b{border:1px solid rgba(201,168,76,.4);color:var(--gold)}
+.p03 .eyebrow{color:var(--ink3)}
+.p03 .headline{color:var(--ink)}
+.p03 .body-copy{color:#5a5880;max-width:460px}
+.p03-body{padding:56px 44px;display:flex;gap:52px;align-items:center}
+.p03-text{flex:1}
+.p03-statbox{width:240px;border:1px solid var(--gold);border-radius:12px;padding:28px 24px;flex-shrink:0}
+.p03-slabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-family:'Inter',sans-serif}
+.p03 .si{border-bottom:1px solid rgba(201,168,76,.2)}
+.p03 .si:last-child{border-bottom:none;padding-bottom:0}
+.p03 .stat-n{color:var(--ink);font-size:42px}
+.p03 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P04 — Ink3 (medium indigo) bg · beige · gold3 glow stats
+   ============================================================ */
+.p04{background:var(--ink3)}
+.p04 .nav{border-bottom:1px solid rgba(245,237,208,.08)}
+.p04 .logo{color:var(--beige)}
+.p04 .nl{color:rgba(245,240,232,.3)}
+.p04-btn-a{background:var(--gold3);color:var(--ink2)}
+.p04-btn-b{border:1px solid rgba(245,237,208,.3);color:var(--gold3)}
+.p04 .eyebrow{color:var(--gold3)}
+.p04 .headline{color:var(--beige)}
+.p04 .body-copy{color:rgba(245,240,232,.45);max-width:460px}
+.p04-body{display:flex;min-height:310px}
+.p04-main{flex:1;padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
+.p04-stats{width:220px;background:rgba(245,237,208,.06);border-left:1px solid rgba(245,237,208,.1);display:flex;flex-direction:column;justify-content:center;padding:40px 28px;gap:0;flex-shrink:0}
+.p04 .si{padding:16px 0;border-bottom:1px solid rgba(245,237,208,.08)}
+.p04 .si:last-child{border-bottom:none}
+.p04 .stat-n{color:var(--gold3);font-size:42px}
+.p04 .stat-l{color:rgba(245,237,208,.3)}
+
+/* ============================================================
+   P05 — Gold3 soft cream bg · ink nav · ink text · no darkness
+   ============================================================ */
+.p05{background:var(--gold3)}
+.p05 .nav{background:var(--gold3);border-bottom:1px solid var(--beige3)}
+.p05 .logo{color:var(--ink)}
+.p05 .nl{color:rgba(26,24,69,.45)}
+.p05-btn-a{background:var(--ink);color:var(--gold2)}
+.p05-btn-b{border:1px solid rgba(26,24,69,.2);color:var(--ink2)}
+.p05 .eyebrow{color:var(--gold)}
+.p05 .headline{color:var(--ink)}
+.p05 .body-copy{color:rgba(45,43,107,.65);max-width:460px}
+.p05-body{padding:60px 44px 0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.p05-stats{display:flex;background:var(--ink);border-top:3px solid var(--gold);margin-top:48px;width:calc(100% + 88px);margin-left:-44px}
+.p05-stats .sc{border-right:1px solid rgba(201,168,76,.1)}
+.p05-stats .sc:last-child{border-right:none}
+.p05 .stat-n{color:var(--gold2)}
+.p05 .stat-l{color:rgba(245,240,232,.3)}
+
+/* ============================================================
+   P06 — Beige bg · ink left thick border · gold2 stats inline
+   ============================================================ */
+.p06{background:var(--beige)}
+.p06 .nav{background:var(--beige);border-bottom:1px solid var(--beige3)}
+.p06 .logo{color:var(--ink)}
+.p06 .nl{color:rgba(45,43,107,.4)}
+.p06-btn-a{background:var(--ink2);color:var(--gold2)}
+.p06-btn-b{border:1px solid rgba(45,43,107,.2);color:var(--ink2)}
+.p06 .eyebrow{color:var(--gold)}
+.p06 .headline{color:var(--ink)}
+.p06 .body-copy{color:#5a5880;max-width:480px}
+.p06-body{display:flex;min-height:300px}
+.p06-stripe{width:6px;background:var(--gold2);flex-shrink:0}
+.p06-inner{flex:1;padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
+.p06-stats{display:flex;gap:36px;padding-top:28px;border-top:1px solid var(--beige3);margin-top:4px}
+.p06 .stat-n{color:var(--gold);font-size:36px}
+.p06 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P07 — Ink2 bg · beige2 card right · warm gold2
+   ============================================================ */
+.p07{background:var(--ink2)}
+.p07 .nav{border-bottom:1px solid rgba(201,168,76,.1)}
+.p07 .logo{color:var(--gold2)}
+.p07 .nl{color:rgba(245,240,232,.3)}
+.p07-btn-a{background:var(--gold2);color:var(--ink)}
+.p07-btn-b{border:1px solid rgba(226,201,126,.3);color:var(--gold2)}
+.p07 .eyebrow{color:var(--gold2)}
+.p07 .headline{color:var(--beige)}
+.p07 .body-copy{color:rgba(245,240,232,.45);max-width:380px}
+.p07-body{display:flex;min-height:320px}
+.p07-main{flex:1;padding:52px 40px;display:flex;flex-direction:column;justify-content:center}
+.p07-card{width:260px;background:var(--beige2);display:flex;flex-direction:column;justify-content:center;padding:40px 28px;flex-shrink:0}
+.p07-clabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;font-family:'Inter',sans-serif}
+.p07 .si{padding:14px 0;border-bottom:1px solid var(--beige3)}
+.p07 .si:last-child{border-bottom:none}
+.p07 .stat-n{color:var(--ink);font-size:42px}
+.p07 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P08 — White bg · full gold2 footer strip · ink stats
+   ============================================================ */
+.p08{background:var(--white)}
+.p08 .nav{background:var(--white);border-bottom:1px solid var(--beige3)}
+.p08 .logo{color:var(--ink)}
+.p08 .nl{color:#9a98b0}
+.p08-btn-a{background:var(--ink2);color:var(--gold2)}
+.p08-btn-b{border:1px solid rgba(45,43,107,.2);color:var(--ink2)}
+.p08 .eyebrow{color:var(--gold)}
+.p08 .headline{color:var(--ink)}
+.p08 .body-copy{color:#5a5880;max-width:500px}
+.p08-body{padding:60px 44px 0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.p08-stats{display:flex;background:var(--gold2);margin-top:52px;width:calc(100% + 88px);margin-left:-44px}
+.p08-stats .sc{border-right:1px solid rgba(26,24,69,.1)}
+.p08-stats .sc:last-child{border-right:none}
+.p08 .stat-n{color:var(--ink);font-size:36px}
+.p08 .stat-l{color:rgba(26,24,69,.55)}
+
+/* ============================================================
+   P09 — Beige2 bg · ink3 left panel · gold stats
+   ============================================================ */
+.p09{background:var(--beige2)}
+.p09 .nav{background:var(--ink3)}
+.p09 .logo{color:var(--gold)}
+.p09 .nl{color:rgba(245,240,232,.3)}
+.p09-btn-a{background:var(--gold);color:var(--ink)}
+.p09-btn-b{border:1px solid rgba(45,43,107,.2);color:var(--ink2)}
+.p09 .eyebrow{color:var(--gold)}
+.p09 .headline{color:var(--ink)}
+.p09 .body-copy{color:#5a5880;max-width:400px}
+.p09-body{display:flex;min-height:320px}
+.p09-left{width:260px;background:var(--ink3);display:flex;flex-direction:column;justify-content:center;padding:44px 28px;flex-shrink:0}
+.p09-slabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,168,76,.45);margin-bottom:28px;font-family:'Inter',sans-serif}
+.p09 .si{padding:14px 0;border-bottom:1px solid rgba(201,168,76,.1)}
+.p09 .si:last-child{border-bottom:none}
+.p09 .stat-n{color:var(--gold);font-size:46px}
+.p09 .stat-l{color:rgba(245,240,232,.3)}
+.p09-right{flex:1;background:var(--beige2);padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
+
+/* ============================================================
+   P10 — Ink bg · gold top band · centered beige text
+   ============================================================ */
+.p10{background:var(--ink)}
+.p10-topband{background:var(--gold);padding:10px 36px;display:flex;justify-content:space-between}
+.p10-bt{font-size:10px;letter-spacing:.12em;color:var(--ink);font-family:'Inter',sans-serif}
+.p10 .nav{border-bottom:1px solid rgba(201,168,76,.1)}
+.p10 .logo{color:var(--beige)}
+.p10 .nl{color:rgba(245,240,232,.3)}
+.p10-btn-a{background:var(--gold);color:var(--ink)}
+.p10-btn-b{border:1px solid rgba(201,168,76,.35);color:var(--gold)}
+.p10 .eyebrow{color:var(--gold)}
+.p10 .headline{color:var(--beige)}
+.p10 .body-copy{color:rgba(245,240,232,.45);max-width:460px}
+.p10-body{padding:56px 44px 0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.p10-stats{display:flex;border-top:1px solid rgba(201,168,76,.12);margin-top:44px;width:100%}
+.p10-stats .sc{border-right:1px solid rgba(201,168,76,.1)}
+.p10-stats .sc:last-child{border-right:none}
+.p10 .stat-n{color:var(--gold);font-size:40px}
+.p10 .stat-l{color:rgba(245,240,232,.3)}
+
+/* ============================================================
+   P11 — White bg · beige right half · ink + gold accent
+   ============================================================ */
+.p11{background:var(--white)}
+.p11 .nav{background:var(--white);border-bottom:1px solid var(--beige3)}
+.p11 .logo{color:var(--ink)}
+.p11 .nl{color:#9a98b0}
+.p11-btn-a{background:var(--gold);color:var(--ink)}
+.p11-btn-b{border:1px solid rgba(201,168,76,.35);color:var(--gold)}
+.p11 .eyebrow{color:var(--gold)}
+.p11 .headline{color:var(--ink)}
+.p11 .body-copy{color:#5a5880;max-width:380px}
+.p11-body{display:flex;min-height:320px}
+.p11-left{flex:1;padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
+.p11-right{width:280px;background:var(--beige);border-left:3px solid var(--gold);display:flex;flex-direction:column;justify-content:center;padding:44px 32px;flex-shrink:0}
+.p11-rlabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;font-family:'Inter',sans-serif}
+.p11 .si{padding:14px 0;border-bottom:1px solid var(--beige3)}
+.p11 .si:last-child{border-bottom:none}
+.p11 .stat-n{color:var(--ink);font-size:46px}
+.p11 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P12 — Beige bg · ink2 nav · gold3 stats bg strip
+   ============================================================ */
+.p12{background:var(--beige)}
+.p12 .nav{background:var(--ink2)}
+.p12 .logo{color:var(--gold2)}
+.p12 .nl{color:rgba(245,240,232,.3)}
+.p12-btn-a{background:var(--gold2);color:var(--ink)}
+.p12-btn-b{border:1px solid rgba(45,43,107,.2);color:var(--ink2)}
+.p12 .eyebrow{color:var(--gold)}
+.p12 .headline{color:var(--ink)}
+.p12 .body-copy{color:#5a5880;max-width:480px}
+.p12-body{padding:56px 44px 0;display:flex;flex-direction:column;align-items:flex-start}
+.p12-stats{display:flex;background:var(--gold3);border-top:1px solid var(--beige3);margin-top:44px;width:calc(100% + 88px);margin-left:-44px}
+.p12-stats .sc{border-right:1px solid var(--beige3)}
+.p12-stats .sc:last-child{border-right:none}
+.p12 .stat-n{color:var(--ink);font-size:36px}
+.p12 .stat-l{color:rgba(26,24,69,.45)}
+
+/* ============================================================
+   P13 — Ink bg · white inset card · gold2 stats
+   ============================================================ */
+.p13{background:var(--ink)}
+.p13 .nav{border-bottom:1px solid rgba(201,168,76,.1)}
+.p13 .logo{color:var(--beige)}
+.p13 .nl{color:rgba(245,240,232,.3)}
+.p13-btn-a{background:var(--gold);color:var(--ink)}
+.p13-btn-b{border:1px solid rgba(201,168,76,.35);color:var(--gold)}
+.p13 .eyebrow{color:var(--gold)}
+.p13 .headline{color:var(--beige)}
+.p13 .body-copy{color:rgba(245,240,232,.45);max-width:380px}
+.p13-body{padding:44px;display:flex;gap:32px;align-items:center}
+.p13-text{flex:1}
+.p13-inset{width:260px;background:var(--white);border-radius:14px;padding:28px 24px;flex-shrink:0}
+.p13-ilabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-family:'Inter',sans-serif}
+.p13 .si{padding:14px 0;border-bottom:1px solid var(--beige3)}
+.p13 .si:last-child{border-bottom:none;padding-bottom:0}
+.p13 .stat-n{color:var(--ink);font-size:42px}
+.p13 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P14 — Full beige3 (sand) bg · ink · gold border stats
+   ============================================================ */
+.p14{background:var(--beige3)}
+.p14 .nav{background:var(--beige3);border-bottom:1px solid rgba(26,24,69,.1)}
+.p14 .logo{color:var(--ink)}
+.p14 .nl{color:rgba(26,24,69,.4)}
+.p14-btn-a{background:var(--ink);color:var(--gold2)}
+.p14-btn-b{border:1px solid rgba(26,24,69,.2);color:var(--ink2)}
+.p14 .eyebrow{color:var(--ink3)}
+.p14 .headline{color:var(--ink)}
+.p14 .body-copy{color:rgba(26,24,69,.6);max-width:460px}
+.p14-body{padding:60px 44px 0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.p14-stats{display:flex;gap:14px;margin-top:44px;padding-bottom:44px}
+.p14-sbox{flex:1;border:1px solid rgba(26,24,69,.15);border-radius:10px;padding:22px 16px;text-align:center;background:rgba(255,255,255,.35)}
+.p14 .stat-n{color:var(--ink);font-size:40px}
+.p14 .stat-l{color:rgba(26,24,69,.5)}
+
+/* ============================================================
+   P15 — Ink bg · gold2 right panel · beige serif headline
+   ============================================================ */
+.p15{background:var(--ink)}
+.p15 .nav{border-bottom:1px solid rgba(226,201,126,.1)}
+.p15 .logo{color:var(--gold2)}
+.p15 .nl{color:rgba(245,240,232,.3)}
+.p15-btn-a{background:var(--beige);color:var(--ink)}
+.p15-btn-b{border:1px solid rgba(245,240,232,.25);color:var(--beige)}
+.p15 .eyebrow{color:var(--gold)}
+.p15 .headline{color:var(--beige)}
+.p15 .body-copy{color:rgba(245,240,232,.45);max-width:380px}
+.p15-body{display:flex;min-height:320px}
+.p15-main{flex:1;padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
+.p15-right{width:260px;background:var(--gold2);display:flex;flex-direction:column;justify-content:center;padding:40px 28px;flex-shrink:0}
+.p15-rlabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);margin-bottom:24px;font-family:'Inter',sans-serif;font-weight:600;opacity:.65}
+.p15 .si{padding:14px 0;border-bottom:1px solid rgba(26,24,69,.12)}
+.p15 .si:last-child{border-bottom:none}
+.p15 .stat-n{color:var(--ink);font-size:44px}
+.p15 .stat-l{color:rgba(26,24,69,.55)}
+
+/* ============================================================
+   P16 — Beige2 bg · ink2 nav · white card hero · gold accent
+   ============================================================ */
+.p16{background:var(--beige2)}
+.p16 .nav{background:var(--ink2)}
+.p16 .logo{color:var(--beige)}
+.p16 .nl{color:rgba(245,240,232,.3)}
+.p16-btn-a{background:var(--gold);color:var(--ink)}
+.p16-btn-b{border:1px solid rgba(201,168,76,.3);color:var(--gold)}
+.p16-card{background:var(--white);border-radius:12px;margin:32px 36px;padding:44px;display:flex;gap:48px;align-items:center}
+.p16-text{flex:1}
+.p16 .eyebrow{color:var(--gold)}
+.p16 .headline{color:var(--ink)}
+.p16 .body-copy{color:#5a5880;max-width:400px}
+.p16-stats{width:200px;flex-shrink:0;display:flex;flex-direction:column;gap:0}
+.p16-slabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-family:'Inter',sans-serif}
+.p16 .si{padding:12px 0;border-bottom:1px solid var(--beige3)}
+.p16 .si:last-child{border-bottom:none}
+.p16 .stat-n{color:var(--ink);font-size:40px}
+.p16 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P17 — White bg · ink3 left strip · gold3 warm stats area
+   ============================================================ */
+.p17{background:var(--white)}
+.p17 .nav{background:var(--white);border-bottom:1px solid var(--beige3)}
+.p17 .logo{color:var(--ink)}
+.p17 .nl{color:#9a98b0}
+.p17-btn-a{background:var(--ink3);color:var(--gold3)}
+.p17-btn-b{border:1px solid rgba(62,60,138,.2);color:var(--ink3)}
+.p17 .eyebrow{color:var(--ink3)}
+.p17 .headline{color:var(--ink)}
+.p17 .body-copy{color:#5a5880;max-width:480px}
+.p17-body{display:flex;min-height:320px}
+.p17-strip{width:6px;background:var(--ink3);flex-shrink:0}
+.p17-main{flex:1;padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
+.p17-stats{display:flex;background:var(--gold3);border-top:1px solid var(--beige3)}
+.p17-stats .sc{border-right:1px solid var(--beige3)}
+.p17-stats .sc:last-child{border-right:none}
+.p17 .stat-n{color:var(--ink);font-size:36px}
+.p17 .stat-l{color:rgba(26,24,69,.5)}
+
+/* ============================================================
+   P18 — Ink bg · beige2 card inset · gold2 stats
+   ============================================================ */
+.p18{background:var(--ink)}
+.p18 .nav{border-bottom:1px solid rgba(201,168,76,.1)}
+.p18 .logo{color:var(--beige)}
+.p18 .nl{color:rgba(245,240,232,.3)}
+.p18-btn-a{background:var(--gold2);color:var(--ink)}
+.p18-btn-b{border:1px solid rgba(226,201,126,.3);color:var(--gold2)}
+.p18 .eyebrow{color:var(--gold2)}
+.p18 .headline{color:var(--beige)}
+.p18 .body-copy{color:rgba(245,240,232,.45);max-width:380px}
+.p18-body{padding:44px;display:flex;gap:28px;align-items:stretch}
+.p18-text{flex:1;display:flex;flex-direction:column;justify-content:center}
+.p18-card{width:260px;background:var(--beige2);border-radius:14px;padding:30px 24px;flex-shrink:0;display:flex;flex-direction:column;justify-content:space-between}
+.p18-clabel{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-family:'Inter',sans-serif;margin-bottom:4px}
+.p18 .si{padding:14px 0;border-bottom:1px solid var(--beige3)}
+.p18 .si:last-child{border-bottom:none;padding-bottom:0}
+.p18 .stat-n{color:var(--ink);font-size:42px}
+.p18 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P19 — Beige bg · wide gold underline nav · ink stats boxes
+   ============================================================ */
+.p19{background:var(--beige)}
+.p19 .nav{background:var(--beige);border-bottom:3px solid var(--gold)}
+.p19 .logo{color:var(--ink)}
+.p19 .nl{color:rgba(45,43,107,.45)}
+.p19-btn-a{background:var(--ink);color:var(--gold2)}
+.p19-btn-b{border:1px solid rgba(45,43,107,.2);color:var(--ink2)}
+.p19 .eyebrow{color:var(--gold)}
+.p19 .headline{color:var(--ink)}
+.p19 .body-copy{color:#5a5880;max-width:460px}
+.p19-body{padding:56px 44px 44px}
+.p19-top{display:flex;gap:56px;align-items:center;margin-bottom:40px}
+.p19-text{flex:1}
+.p19-stats{display:flex;gap:14px}
+.p19-sbox{flex:1;background:var(--white);border:1px solid var(--beige3);border-radius:10px;padding:20px 16px;text-align:center}
+.p19 .stat-n{color:var(--ink);font-size:40px}
+.p19 .stat-l{color:#9a98b0}
+
+/* ============================================================
+   P20 — Ink2 bg · centered logo · gold rule · beige all centred
+   ============================================================ */
+.p20{background:var(--ink2)}
+.p20 .nav{border-bottom:1px solid rgba(201,168,76,.1);justify-content:space-between}
+.p20 .logo{color:var(--beige)}
+.p20 .logo em{font-style:normal;color:var(--gold)}
+.p20 .nl{color:rgba(245,240,232,.3)}
+.p20-btn-a{background:var(--gold);color:var(--ink)}
+.p20-btn-b{border:1px solid rgba(201,168,76,.4);color:var(--gold)}
+.p20 .eyebrow{color:var(--gold)}
+.p20 .headline{color:var(--beige)}
+.p20 .body-copy{color:rgba(245,240,232,.45);max-width:480px}
+.p20-body{padding:60px 44px 0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.p20-rule{width:60px;height:1px;background:var(--gold);margin:0 auto 20px;opacity:.4}
+.p20-stats{display:flex;gap:0;border-top:1px solid rgba(201,168,76,.1);margin-top:44px;width:100%}
+.p20-stats .sc{border-right:1px solid rgba(201,168,76,.1)}
+.p20-stats .sc:last-child{border-right:none}
+.p20 .stat-n{color:var(--gold);font-size:40px}
+.p20 .stat-l{color:rgba(245,240,232,.3)}
+
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Ladie Ramos · RMT</h1>
+  <p>20 Premium Color Schemes — Identical Copy</p>
+  <div class="divider"></div>
+</div>
+
+
+<!-- P01 -->
+<div class="wrap">
+  <div class="tag">01 — Deep ink · warm gold2 accents · beige text</div>
+  <div class="card p01">
+    <div class="nav p01"><div class="logo">Ladie <em>Ramos</em> · RMT</div><div class="links"><span class="nl">Home</span><span class="nl">Services</span><span class="nl">About</span><span class="nl">Locations</span></div><div class="btn p01-btn-a">Book Now</div></div>
+    <div class="p01-body">
+      <div class="eyebrow p01">Registered Massage Therapist</div>
+      <div class="headline p01">Healing touch for every stage of life</div>
+      <div class="body-copy p01">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns"><div class="btn p01-btn-a">Book a Session</div><div class="btn-outline p01-btn-b">View Services</div></div>
+      <div class="p01-stats stat-row">
+        <div class="sc"><div class="stat-n p01">12+</div><div class="stat-l p01">Years Experience</div></div>
+        <div class="sc"><div class="stat-n p01">7</div><div class="stat-l p01">Certifications</div></div>
+        <div class="sc" style="border-right:none"><div class="stat-n p01">2</div><div class="stat-l p01">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P02 -->
+<div class="wrap">
+  <div class="tag">02 — Warm cream (gold3) hero · ink nav · ink stats strip</div>
+  <div class="card p02">
+    <div class="nav p02"><div class="logo p02">Ladie <em style="font-style:normal;color:var(--gold2)">Ramos</em> · RMT</div><div class="links"><span class="nl p02">Home</span><span class="nl p02">Services</span><span class="nl p02">About</span><span class="nl p02">Locations</span></div><div class="btn p02-btn-a">Book Now</div></div>
+    <div class="p02-body">
+      <div class="eyebrow p02">Registered Massage Therapist</div>
+      <div class="headline p02 lg">Healing touch for every stage of life</div>
+      <div class="body-copy p02">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns"><div class="btn p02-btn-a">Book a Session</div><div class="btn-outline p02-btn-b">View Services</div></div>
+    </div>
+    <div class="p02-stats stat-row">
+      <div class="sc"><div class="stat-n p02">12+</div><div class="stat-l p02">Years Experience</div></div>
+      <div class="sc"><div class="stat-n p02">7</div><div class="stat-l p02">Certifications</div></div>
+      <div class="sc" style="border-right:none"><div class="stat-n p02">2</div><div class="stat-l p02">Clinic Locations</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P03 -->
+<div class="wrap">
+  <div class="tag">03 — White bg · ink2 nav · gold border stat card</div>
+  <div class="card p03">
+    <div class="nav p03"><div class="logo p03">Ladie Ramos · RMT</div><div class="links"><span class="nl p03">Home</span><span class="nl p03">Services</span><span class="nl p03">About</span><span class="nl p03">Locations</span></div><div class="btn p03-btn-a">Book Now</div></div>
+    <div class="p03-body">
+      <div class="p03-text">
+        <div class="eyebrow p03">Registered Massage Therapist</div>
+        <div class="headline p03">Healing touch for every stage of life</div>
+        <div class="body-copy p03">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p03-btn-a">Book a Session</div><div class="btn-outline p03-btn-b">View Services</div></div>
+      </div>
+      <div class="p03-statbox">
+        <div class="p03-slabel">Experience &amp; Credentials</div>
+        <div class="si p03"><div class="stat-n p03">12+</div><div class="stat-l p03">Years Experience</div></div>
+        <div class="si p03"><div class="stat-n p03">7</div><div class="stat-l p03">Certifications</div></div>
+        <div class="si p03"><div class="stat-n p03">2</div><div class="stat-l p03">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P04 -->
+<div class="wrap">
+  <div class="tag">04 — Ink3 medium indigo · gold3 cream accents · stats panel</div>
+  <div class="card p04">
+    <div class="nav p04"><div class="logo p04">Ladie Ramos · RMT</div><div class="links"><span class="nl p04">Home</span><span class="nl p04">Services</span><span class="nl p04">About</span><span class="nl p04">Locations</span></div><div class="btn p04-btn-a">Book Now</div></div>
+    <div class="p04-body">
+      <div class="p04-main">
+        <div class="eyebrow p04">Registered Massage Therapist</div>
+        <div class="headline p04">Healing touch for every stage of life</div>
+        <div class="body-copy p04">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p04-btn-a">Book a Session</div><div class="btn-outline p04-btn-b">View Services</div></div>
+      </div>
+      <div class="p04-stats">
+        <div class="si p04"><div class="stat-n p04">12+</div><div class="stat-l p04">Years Experience</div></div>
+        <div class="si p04"><div class="stat-n p04">7</div><div class="stat-l p04">Certifications</div></div>
+        <div class="si p04"><div class="stat-n p04">2</div><div class="stat-l p04">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P05 -->
+<div class="wrap">
+  <div class="tag">05 — Gold3 soft cream all over · ink nav · ink gold strip stats</div>
+  <div class="card p05">
+    <div class="nav p05"><div class="logo p05">Ladie Ramos · RMT</div><div class="links"><span class="nl p05">Home</span><span class="nl p05">Services</span><span class="nl p05">About</span><span class="nl p05">Locations</span></div><div class="btn p05-btn-a">Book Now</div></div>
+    <div class="p05-body">
+      <div class="eyebrow p05">Registered Massage Therapist</div>
+      <div class="headline p05 lg">Healing touch for every stage of life</div>
+      <div class="body-copy p05">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns"><div class="btn p05-btn-a">Book a Session</div><div class="btn-outline p05-btn-b">View Services</div></div>
+    </div>
+    <div class="p05-stats stat-row">
+      <div class="sc"><div class="stat-n p05">12+</div><div class="stat-l p05">Years Experience</div></div>
+      <div class="sc"><div class="stat-n p05">7</div><div class="stat-l p05">Certifications</div></div>
+      <div class="sc" style="border-right:none"><div class="stat-n p05">2</div><div class="stat-l p05">Clinic Locations</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P06 -->
+<div class="wrap">
+  <div class="tag">06 — Beige bg · gold2 left stripe · ink2 CTA · inline stats</div>
+  <div class="card p06">
+    <div class="nav p06"><div class="logo p06">Ladie Ramos · RMT</div><div class="links"><span class="nl p06">Home</span><span class="nl p06">Services</span><span class="nl p06">About</span><span class="nl p06">Locations</span></div><div class="btn p06-btn-a">Book Now</div></div>
+    <div class="p06-body">
+      <div class="p06-stripe"></div>
+      <div class="p06-inner">
+        <div class="eyebrow p06">Registered Massage Therapist</div>
+        <div class="headline p06">Healing touch for every stage of life</div>
+        <div class="body-copy p06">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p06-btn-a">Book a Session</div><div class="btn-outline p06-btn-b">View Services</div></div>
+        <div class="p06-stats">
+          <div><div class="stat-n p06">12+</div><div class="stat-l p06">Years Experience</div></div>
+          <div><div class="stat-n p06">7</div><div class="stat-l p06">Certifications</div></div>
+          <div><div class="stat-n p06">2</div><div class="stat-l p06">Clinic Locations</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P07 -->
+<div class="wrap">
+  <div class="tag">07 — Ink2 bg · warm gold2 · beige2 stat card right</div>
+  <div class="card p07">
+    <div class="nav p07"><div class="logo p07">Ladie Ramos · RMT</div><div class="links"><span class="nl p07">Home</span><span class="nl p07">Services</span><span class="nl p07">About</span><span class="nl p07">Locations</span></div><div class="btn p07-btn-a">Book Now</div></div>
+    <div class="p07-body">
+      <div class="p07-main">
+        <div class="eyebrow p07">Registered Massage Therapist</div>
+        <div class="headline p07">Healing touch for every stage of life</div>
+        <div class="body-copy p07">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p07-btn-a">Book a Session</div><div class="btn-outline p07-btn-b">View Services</div></div>
+      </div>
+      <div class="p07-card">
+        <div class="p07-clabel">Experience &amp; Credentials</div>
+        <div class="si p07"><div class="stat-n p07">12+</div><div class="stat-l p07">Years Experience</div></div>
+        <div class="si p07"><div class="stat-n p07">7</div><div class="stat-l p07">Certifications</div></div>
+        <div class="si p07"><div class="stat-n p07">2</div><div class="stat-l p07">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P08 -->
+<div class="wrap">
+  <div class="tag">08 — White bg · ink2 CTAs · gold2 full-width footer stats</div>
+  <div class="card p08">
+    <div class="nav p08"><div class="logo p08">Ladie Ramos · RMT</div><div class="links"><span class="nl p08">Home</span><span class="nl p08">Services</span><span class="nl p08">About</span><span class="nl p08">Locations</span></div><div class="btn p08-btn-a">Book Now</div></div>
+    <div class="p08-body">
+      <div class="eyebrow p08">Registered Massage Therapist</div>
+      <div class="headline p08 lg">Healing touch for every stage of life</div>
+      <div class="body-copy p08">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns"><div class="btn p08-btn-a">Book a Session</div><div class="btn-outline p08-btn-b">View Services</div></div>
+    </div>
+    <div class="p08-stats stat-row">
+      <div class="sc"><div class="stat-n p08">12+</div><div class="stat-l p08">Years Experience</div></div>
+      <div class="sc"><div class="stat-n p08">7</div><div class="stat-l p08">Certifications</div></div>
+      <div class="sc" style="border-right:none"><div class="stat-n p08">2</div><div class="stat-l p08">Clinic Locations</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P09 -->
+<div class="wrap">
+  <div class="tag">09 — Beige2 bg · ink3 left stats panel · beige right</div>
+  <div class="card p09">
+    <div class="nav p09"><div class="logo p09">Ladie Ramos · RMT</div><div class="links"><span class="nl p09">Home</span><span class="nl p09">Services</span><span class="nl p09">About</span><span class="nl p09">Locations</span></div><div class="btn p09-btn-a">Book Now</div></div>
+    <div class="p09-body">
+      <div class="p09-left">
+        <div class="p09-slabel">Experience &amp; Credentials</div>
+        <div class="si p09"><div class="stat-n p09">12+</div><div class="stat-l p09">Years Experience</div></div>
+        <div class="si p09"><div class="stat-n p09">7</div><div class="stat-l p09">Certifications</div></div>
+        <div class="si p09"><div class="stat-n p09">2</div><div class="stat-l p09">Clinic Locations</div></div>
+      </div>
+      <div class="p09-right">
+        <div class="eyebrow p09">Registered Massage Therapist</div>
+        <div class="headline p09">Healing touch for every stage of life</div>
+        <div class="body-copy p09">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p09-btn-a">Book a Session</div><div class="btn-outline p09-btn-b">View Services</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P10 -->
+<div class="wrap">
+  <div class="tag">10 — Ink bg · gold announcement band · centred hero</div>
+  <div class="card p10">
+    <div class="p10-topband"><span class="p10-bt">Now Accepting New Clients</span><span class="p10-bt">Brampton · Orangeville · Mobile</span></div>
+    <div class="nav p10"><div class="logo p10">Ladie Ramos · RMT</div><div class="links"><span class="nl p10">Home</span><span class="nl p10">Services</span><span class="nl p10">About</span><span class="nl p10">Locations</span></div><div class="btn p10-btn-a">Book Now</div></div>
+    <div class="p10-body">
+      <div class="eyebrow p10">Registered Massage Therapist</div>
+      <div class="headline p10 lg">Healing touch for every stage of life</div>
+      <div class="body-copy p10">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns"><div class="btn p10-btn-a">Book a Session</div><div class="btn-outline p10-btn-b">View Services</div></div>
+    </div>
+    <div class="p10-stats stat-row">
+      <div class="sc"><div class="stat-n p10">12+</div><div class="stat-l p10">Years Experience</div></div>
+      <div class="sc"><div class="stat-n p10">7</div><div class="stat-l p10">Certifications</div></div>
+      <div class="sc" style="border-right:none"><div class="stat-n p10">2</div><div class="stat-l p10">Clinic Locations</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P11 -->
+<div class="wrap">
+  <div class="tag">11 — White bg · gold left border · beige stats panel right</div>
+  <div class="card p11">
+    <div class="nav p11"><div class="logo p11">Ladie Ramos · RMT</div><div class="links"><span class="nl p11">Home</span><span class="nl p11">Services</span><span class="nl p11">About</span><span class="nl p11">Locations</span></div><div class="btn p11-btn-a">Book Now</div></div>
+    <div class="p11-body">
+      <div class="p11-left">
+        <div class="eyebrow p11">Registered Massage Therapist</div>
+        <div class="headline p11">Healing touch for every stage of life</div>
+        <div class="body-copy p11">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p11-btn-a">Book a Session</div><div class="btn-outline p11-btn-b">View Services</div></div>
+      </div>
+      <div class="p11-right">
+        <div class="p11-rlabel">Experience &amp; Credentials</div>
+        <div class="si p11"><div class="stat-n p11">12+</div><div class="stat-l p11">Years Experience</div></div>
+        <div class="si p11"><div class="stat-n p11">7</div><div class="stat-l p11">Certifications</div></div>
+        <div class="si p11"><div class="stat-n p11">2</div><div class="stat-l p11">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P12 -->
+<div class="wrap">
+  <div class="tag">12 — Beige bg · ink2 nav · gold3 warm stats footer</div>
+  <div class="card p12">
+    <div class="nav p12"><div class="logo p12">Ladie Ramos · RMT</div><div class="links"><span class="nl p12">Home</span><span class="nl p12">Services</span><span class="nl p12">About</span><span class="nl p12">Locations</span></div><div class="btn p12-btn-a">Book Now</div></div>
+    <div class="p12-body">
+      <div class="eyebrow p12">Registered Massage Therapist</div>
+      <div class="headline p12 lg">Healing touch for every stage of life</div>
+      <div class="body-copy p12">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns"><div class="btn p12-btn-a">Book a Session</div><div class="btn-outline p12-btn-b">View Services</div></div>
+    </div>
+    <div class="p12-stats stat-row">
+      <div class="sc"><div class="stat-n p12">12+</div><div class="stat-l p12">Years Experience</div></div>
+      <div class="sc"><div class="stat-n p12">7</div><div class="stat-l p12">Certifications</div></div>
+      <div class="sc" style="border-right:none"><div class="stat-n p12">2</div><div class="stat-l p12">Clinic Locations</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P13 -->
+<div class="wrap">
+  <div class="tag">13 — Ink bg · white inset card right · gold stats</div>
+  <div class="card p13">
+    <div class="nav p13"><div class="logo p13">Ladie Ramos · RMT</div><div class="links"><span class="nl p13">Home</span><span class="nl p13">Services</span><span class="nl p13">About</span><span class="nl p13">Locations</span></div><div class="btn p13-btn-a">Book Now</div></div>
+    <div class="p13-body">
+      <div class="p13-text">
+        <div class="eyebrow p13">Registered Massage Therapist</div>
+        <div class="headline p13">Healing touch for every stage of life</div>
+        <div class="body-copy p13">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p13-btn-a">Book a Session</div><div class="btn-outline p13-btn-b">View Services</div></div>
+      </div>
+      <div class="p13-inset">
+        <div class="p13-ilabel">Experience &amp; Credentials</div>
+        <div class="si p13"><div class="stat-n p13">12+</div><div class="stat-l p13">Years Experience</div></div>
+        <div class="si p13"><div class="stat-n p13">7</div><div class="stat-l p13">Certifications</div></div>
+        <div class="si p13"><div class="stat-n p13">2</div><div class="stat-l p13">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P14 -->
+<div class="wrap">
+  <div class="tag">14 — Sand (beige3) bg · ink text · translucent stat boxes</div>
+  <div class="card p14">
+    <div class="nav p14"><div class="logo p14">Ladie Ramos · RMT</div><div class="links"><span class="nl p14">Home</span><span class="nl p14">Services</span><span class="nl p14">About</span><span class="nl p14">Locations</span></div><div class="btn p14-btn-a">Book Now</div></div>
+    <div class="p14-body">
+      <div class="eyebrow p14">Registered Massage Therapist</div>
+      <div class="headline p14 lg">Healing touch for every stage of life</div>
+      <div class="body-copy p14">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns"><div class="btn p14-btn-a">Book a Session</div><div class="btn-outline p14-btn-b">View Services</div></div>
+      <div class="p14-stats">
+        <div class="p14-sbox"><div class="stat-n p14">12+</div><div class="stat-l p14">Years Experience</div></div>
+        <div class="p14-sbox"><div class="stat-n p14">7</div><div class="stat-l p14">Certifications</div></div>
+        <div class="p14-sbox"><div class="stat-n p14">2</div><div class="stat-l p14">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P15 -->
+<div class="wrap">
+  <div class="tag">15 — Ink bg · gold2 right stat panel · beige primary CTA</div>
+  <div class="card p15">
+    <div class="nav p15"><div class="logo p15">Ladie Ramos · RMT</div><div class="links"><span class="nl p15">Home</span><span class="nl p15">Services</span><span class="nl p15">About</span><span class="nl p15">Locations</span></div><div class="btn p15-btn-a">Book Now</div></div>
+    <div class="p15-body">
+      <div class="p15-main">
+        <div class="eyebrow p15">Registered Massage Therapist</div>
+        <div class="headline p15">Healing touch for every stage of life</div>
+        <div class="body-copy p15">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p15-btn-a">Book a Session</div><div class="btn-outline p15-btn-b">View Services</div></div>
+      </div>
+      <div class="p15-right">
+        <div class="p15-rlabel">Experience &amp; Credentials</div>
+        <div class="si p15"><div class="stat-n p15">12+</div><div class="stat-l p15">Years Experience</div></div>
+        <div class="si p15"><div class="stat-n p15">7</div><div class="stat-l p15">Certifications</div></div>
+        <div class="si p15"><div class="stat-n p15">2</div><div class="stat-l p15">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P16 -->
+<div class="wrap">
+  <div class="tag">16 — Beige2 outer · ink2 nav · white floating card inset</div>
+  <div class="card p16">
+    <div class="nav p16"><div class="logo p16">Ladie Ramos · RMT</div><div class="links"><span class="nl p16">Home</span><span class="nl p16">Services</span><span class="nl p16">About</span><span class="nl p16">Locations</span></div><div class="btn p16-btn-a">Book Now</div></div>
+    <div class="p16-card">
+      <div class="p16-text">
+        <div class="eyebrow p16">Registered Massage Therapist</div>
+        <div class="headline p16">Healing touch for every stage of life</div>
+        <div class="body-copy p16">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p16-btn-a">Book a Session</div><div class="btn-outline" style="border:1px solid rgba(201,168,76,.35);color:var(--gold)">View Services</div></div>
+      </div>
+      <div class="p16-stats">
+        <div class="p16-slabel">Experience</div>
+        <div class="si p16"><div class="stat-n p16">12+</div><div class="stat-l p16">Years Experience</div></div>
+        <div class="si p16"><div class="stat-n p16">7</div><div class="stat-l p16">Certifications</div></div>
+        <div class="si p16"><div class="stat-n p16">2</div><div class="stat-l p16">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P17 -->
+<div class="wrap">
+  <div class="tag">17 — White bg · ink3 left stripe · gold3 stats footer</div>
+  <div class="card p17">
+    <div class="nav p17"><div class="logo p17">Ladie Ramos · RMT</div><div class="links"><span class="nl p17">Home</span><span class="nl p17">Services</span><span class="nl p17">About</span><span class="nl p17">Locations</span></div><div class="btn p17-btn-a">Book Now</div></div>
+    <div class="p17-body">
+      <div class="p17-strip"></div>
+      <div class="p17-main">
+        <div class="eyebrow p17">Registered Massage Therapist</div>
+        <div class="headline p17">Healing touch for every stage of life</div>
+        <div class="body-copy p17">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p17-btn-a">Book a Session</div><div class="btn-outline p17-btn-b">View Services</div></div>
+      </div>
+    </div>
+    <div class="p17-stats stat-row">
+      <div class="sc"><div class="stat-n p17">12+</div><div class="stat-l p17">Years Experience</div></div>
+      <div class="sc"><div class="stat-n p17">7</div><div class="stat-l p17">Certifications</div></div>
+      <div class="sc" style="border-right:none"><div class="stat-n p17">2</div><div class="stat-l p17">Clinic Locations</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P18 -->
+<div class="wrap">
+  <div class="tag">18 — Ink bg · gold2 eyebrow &amp; CTA · beige2 rounded stat card</div>
+  <div class="card p18">
+    <div class="nav p18"><div class="logo p18">Ladie Ramos · RMT</div><div class="links"><span class="nl p18">Home</span><span class="nl p18">Services</span><span class="nl p18">About</span><span class="nl p18">Locations</span></div><div class="btn p18-btn-a">Book Now</div></div>
+    <div class="p18-body">
+      <div class="p18-text">
+        <div class="eyebrow p18">Registered Massage Therapist</div>
+        <div class="headline p18">Healing touch for every stage of life</div>
+        <div class="body-copy p18">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="btns"><div class="btn p18-btn-a">Book a Session</div><div class="btn-outline p18-btn-b">View Services</div></div>
+      </div>
+      <div class="p18-card">
+        <div class="p18-clabel">Experience &amp; Credentials</div>
+        <div class="si p18"><div class="stat-n p18">12+</div><div class="stat-l p18">Years Experience</div></div>
+        <div class="si p18"><div class="stat-n p18">7</div><div class="stat-l p18">Certifications</div></div>
+        <div class="si p18"><div class="stat-n p18">2</div><div class="stat-l p18">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P19 -->
+<div class="wrap">
+  <div class="tag">19 — Beige bg · gold underline nav · white stat boxes below</div>
+  <div class="card p19">
+    <div class="nav p19"><div class="logo p19">Ladie Ramos · RMT</div><div class="links"><span class="nl p19">Home</span><span class="nl p19">Services</span><span class="nl p19">About</span><span class="nl p19">Locations</span></div><div class="btn p19-btn-a">Book Now</div></div>
+    <div class="p19-body">
+      <div class="p19-top">
+        <div class="p19-text">
+          <div class="eyebrow p19">Registered Massage Therapist</div>
+          <div class="headline p19">Healing touch for every stage of life</div>
+          <div class="body-copy p19">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+          <div class="btns"><div class="btn p19-btn-a">Book a Session</div><div class="btn-outline p19-btn-b">View Services</div></div>
+        </div>
+      </div>
+      <div class="p19-stats">
+        <div class="p19-sbox"><div class="stat-n p19">12+</div><div class="stat-l p19">Years Experience</div></div>
+        <div class="p19-sbox"><div class="stat-n p19">7</div><div class="stat-l p19">Certifications</div></div>
+        <div class="p19-sbox"><div class="stat-n p19">2</div><div class="stat-l p19">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- P20 -->
+<div class="wrap">
+  <div class="tag">20 — Ink2 bg · centred layout · gold rule · bottom stat row</div>
+  <div class="card p20">
+    <div class="nav p20"><div class="logo p20">Ladie <em>Ramos</em> · RMT</div><div class="links"><span class="nl p20">Home</span><span class="nl p20">Services</span><span class="nl p20">About</span><span class="nl p20">Locations</span></div><div class="btn p20-btn-a">Book Now</div></div>
+    <div class="p20-body">
+      <div class="p20-rule"></div>
+      <div class="eyebrow p20">Registered Massage Therapist</div>
+      <div class="headline p20 lg">Healing touch for every stage of life</div>
+      <div class="body-copy p20">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+      <div class="btns" style="justify-content:center"><div class="btn p20-btn-a">Book a Session</div><div class="btn-outline p20-btn-b">View Services</div></div>
+    </div>
+    <div class="p20-stats stat-row">
+      <div class="sc"><div class="stat-n p20">12+</div><div class="stat-l p20">Years Experience</div></div>
+      <div class="sc"><div class="stat-n p20">7</div><div class="stat-l p20">Certifications</div></div>
+      <div class="sc" style="border-right:none"><div class="stat-n p20">2</div><div class="stat-l p20">Clinic Locations</div></div>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>
