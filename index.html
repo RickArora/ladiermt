@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ladie Ramos RMT — Homepage Mockups</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#1A1845;--ink2:#2D2B6B;--ink3:#3E3C8A;
+  --beige:#F5F0E8;--beige2:#EDE6D6;--beige3:#D4C9B0;
+  --gold:#C9A84C;--gold2:#E2C97E;--gold3:#F5EDD0;
+  --white:#FFFFFF;
+}
+body{background:#E8E3D8;font-family:'Inter',sans-serif;padding:48px 24px}
+.page-header{text-align:center;margin-bottom:56px}
+.page-header h1{font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.page-header p{font-size:11px;color:#888;letter-spacing:.12em;text-transform:uppercase}
+.divider{width:40px;height:1px;background:var(--gold);margin:14px auto 0}
+
+.wrap{max-width:900px;margin:0 auto 64px}
+.tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#999;margin-bottom:10px;font-family:'Inter',sans-serif}
+
+/* SHARED */
+.serif{font-family:'Cormorant Garamond',serif}
+.g{color:var(--gold)}
+.g2{color:var(--gold2)}
+.bg-ink{background:var(--ink)}
+.bg-inkd{background:var(--ink2)}
+.bg-beige{background:var(--beige)}
+.bg-beige2{background:var(--beige2)}
+.bg-white{background:var(--white)}
+.btn-g{background:var(--gold);color:var(--ink);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:3px;display:inline-block;cursor:pointer;font-family:'Inter',sans-serif}
+.btn-ol{border:1px solid rgba(201,168,76,.5);color:var(--gold);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:3px;display:inline-block;font-family:'Inter',sans-serif}
+.btn-ink{background:var(--ink);color:var(--gold2);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:3px;display:inline-block;font-family:'Inter',sans-serif}
+.btn-ol-dark{border:1px solid rgba(45,43,107,.25);color:var(--ink2);font-size:11px;letter-spacing:.08em;padding:10px 22px;border-radius:3px;display:inline-block;font-family:'Inter',sans-serif}
+.card{border-radius:16px;overflow:hidden}
+.gold-line{width:36px;height:1px;background:var(--gold);display:block}
+.gold-dot{width:5px;height:5px;background:var(--gold);border-radius:50%;flex-shrink:0}
+
+/* NAV SHARED */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 32px}
+.logo-serif{font-family:'Cormorant Garamond',serif;letter-spacing:.1em}
+.nav-links{display:flex;gap:20px}
+.nav-link{font-size:11px;letter-spacing:.06em;font-family:'Inter',sans-serif}
+
+/* ============ M1 ============ */
+.m1{background:var(--ink2)}
+.m1 .nav{border-bottom:1px solid rgba(201,168,76,.15)}
+.m1 .logo-serif{color:var(--gold);font-size:16px}
+.m1 .nav-link{color:rgba(245,240,232,.45)}
+.m1 .nav-link.act{color:var(--gold2)}
+.m1-hero{display:flex;justify-content:space-between;align-items:center;padding:56px 32px 52px;gap:32px}
+.m1-eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;font-family:'Inter',sans-serif}
+.m1-h1{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:300;line-height:1.12;color:var(--beige);margin-bottom:16px}
+.m1-h1 em{color:var(--gold2);font-style:italic}
+.m1-sub{font-size:13px;line-height:1.7;color:rgba(245,240,232,.5);margin-bottom:32px;max-width:360px}
+.m1-btns{display:flex;gap:12px}
+.m1-stats{display:flex;flex-direction:column;gap:0;align-items:flex-end;flex-shrink:0}
+.m1-stat{text-align:right;padding:12px 0}
+.m1-stat-n{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--gold)}
+.m1-stat-l{font-size:10px;letter-spacing:.08em;color:rgba(245,240,232,.35);font-family:'Inter',sans-serif;margin-top:2px}
+.m1-rule{width:1px;height:28px;background:rgba(201,168,76,.2);margin:0 auto}
+
+/* ============ M2 ============ */
+.m2{background:var(--beige)}
+.m2 .nav{border-bottom:1px solid var(--beige3)}
+.m2 .logo-serif{color:var(--ink);font-size:16px}
+.m2 .nav-link{color:rgba(45,43,107,.5)}
+.m2-body{text-align:center;padding:56px 48px 40px}
+.m2-badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding:5px 16px;border-radius:20px;margin-bottom:22px;font-family:'Inter',sans-serif}
+.m2-h1{font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:14px}
+.m2-h1 em{color:var(--ink3)}
+.m2-sub{font-size:13px;line-height:1.7;color:#5a5880;max-width:440px;margin:0 auto 30px;font-family:'Inter',sans-serif}
+.m2-btns{display:flex;gap:12px;justify-content:center}
+.m2-bar{display:flex;border-top:1px solid var(--beige3)}
+.m2-bar-item{flex:1;text-align:center;padding:16px 8px;border-right:1px solid var(--beige3)}
+.m2-bar-item:last-child{border-right:none}
+.m2-bar-n{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--ink)}
+.m2-bar-l{font-size:10px;letter-spacing:.06em;color:#9a98b0;margin-top:2px;font-family:'Inter',sans-serif}
+
+/* ============ M3 ============ */
+.m3{background:var(--ink2);display:flex}
+.m3-left{width:40%;background:var(--ink);position:relative;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px}
+.m3-photo{position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(201,168,76,.03) 0,rgba(201,168,76,.03) 1px,transparent 1px,transparent 20px);display:flex;align-items:center;justify-content:center}
+.m3-photo-label{font-family:'Cormorant Garamond',serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:rgba(201,168,76,.15)}
+.m3-namecard{position:relative;z-index:1;background:rgba(26,24,69,.9);border:1px solid rgba(201,168,76,.3);border-radius:8px;padding:14px 18px}
+.m3-name{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold2)}
+.m3-title{font-size:11px;letter-spacing:.06em;color:rgba(245,240,232,.4);margin-top:3px}
+.m3-right{flex:1;padding:48px 32px;display:flex;flex-direction:column;justify-content:center}
+.m3-eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-family:'Inter',sans-serif}
+.m3-h1{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:300;line-height:1.2;color:var(--beige);margin-bottom:14px}
+.m3-body{font-size:12px;line-height:1.7;color:rgba(245,240,232,.45);margin-bottom:24px}
+.m3-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.m3-pill{background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.25);color:var(--gold2);font-size:10px;letter-spacing:.06em;padding:5px 12px;border-radius:20px;font-family:'Inter',sans-serif}
+
+/* ============ M4 ============ */
+.m4{background:var(--beige)}
+.m4-top-bar{height:3px;background:var(--gold)}
+.m4 .nav{padding:22px 36px}
+.m4-logo-wrap .logo-serif{color:var(--ink);font-size:20px}
+.m4-logo-wrap .sub{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:2px;font-family:'Inter',sans-serif}
+.m4 .nav-link{color:rgba(45,43,107,.5)}
+.m4-hero{padding:44px 36px;display:flex;gap:52px;align-items:center}
+.m4-text{flex:1}
+.m4-h1{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:300;line-height:1.2;color:var(--ink);margin-bottom:14px}
+.m4-sub{font-size:13px;line-height:1.7;color:#5a5880;margin-bottom:26px}
+.m4-svcs{flex:0 0 220px;display:flex;flex-direction:column;gap:10px}
+.m4-svc{background:var(--white);border:1px solid var(--beige3);border-radius:8px;padding:12px 16px}
+.m4-svc-name{font-size:12px;font-weight:500;color:var(--ink)}
+.m4-svc-price{font-size:11px;color:var(--gold);margin-top:2px}
+
+/* ============ M5 ============ */
+.m5{background:var(--ink);padding:40px}
+.m5-header{text-align:center;margin-bottom:36px}
+.m5-logo{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-family:'Inter',sans-serif}
+.m5-h1{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:300;color:var(--beige);margin-bottom:8px}
+.m5-h1 em{color:var(--gold);font-style:italic}
+.m5-sub{font-size:12px;color:rgba(245,240,232,.4);font-family:'Inter',sans-serif}
+.m5-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:32px}
+.m5-card{background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.15);border-radius:10px;padding:20px}
+.m5-card.feat{border-color:var(--gold);background:rgba(201,168,76,.07)}
+.m5-card-icon{font-size:20px;color:var(--gold);margin-bottom:10px;font-family:'Cormorant Garamond',serif}
+.m5-card-title{font-size:13px;font-weight:500;color:var(--beige);margin-bottom:5px;font-family:'Inter',sans-serif}
+.m5-card-desc{font-size:11px;line-height:1.55;color:rgba(245,240,232,.35);font-family:'Inter',sans-serif}
+
+/* ============ M6 ============ */
+.m6{background:var(--beige2)}
+.m6-hero{background:var(--ink);padding:44px 32px 56px}
+.m6 .logo-serif{color:var(--gold2);font-size:16px}
+.m6-h1{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300;line-height:1.15;color:var(--beige);margin-bottom:10px;max-width:400px}
+.m6-h1 em{color:var(--gold2);font-style:italic}
+.m6-sub{font-size:12px;color:rgba(245,240,232,.35);letter-spacing:.06em;font-family:'Inter',sans-serif}
+.m6-pricing{display:flex;margin:0 32px;transform:translateY(-24px);background:var(--white);border-radius:12px;overflow:hidden;border:1px solid var(--beige3)}
+.m6-item{flex:1;padding:18px 12px;text-align:center;border-right:1px solid var(--beige3)}
+.m6-item:last-child{border-right:none}
+.m6-item.feat{background:var(--ink)}
+.m6-dur{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#bbb;font-family:'Inter',sans-serif}
+.m6-item.feat .m6-dur{color:rgba(201,168,76,.55)}
+.m6-amt{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--ink);margin:4px 0}
+.m6-item.feat .m6-amt{color:var(--gold2)}
+.m6-tag2{font-size:9px;color:#bbb;font-family:'Inter',sans-serif}
+.m6-item.feat .m6-tag2{color:rgba(245,240,232,.35)}
+
+/* ============ M7 ============ */
+.m7{background:var(--beige)}
+.m7 .nav{background:var(--ink)}
+.m7 .logo-serif{color:var(--gold);font-size:16px}
+.m7 .nav-link{color:rgba(245,240,232,.4)}
+.m7-main{display:flex}
+.m7-left{flex:1;padding:36px 28px}
+.m7-eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;font-family:'Inter',sans-serif}
+.m7-h1{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:300;line-height:1.2;color:var(--ink);margin-bottom:12px}
+.m7-body{font-size:12px;line-height:1.7;color:#5a5880;margin-bottom:22px}
+.m7-cred{display:flex;align-items:center;gap:10px;font-size:11px;color:var(--ink2);margin-bottom:10px;font-family:'Inter',sans-serif}
+.m7-right{width:270px;background:var(--white);border-left:1px solid var(--beige3);padding:28px 22px;display:flex;flex-direction:column;gap:14px}
+.m7-rlabel{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-family:'Inter',sans-serif}
+.m7-testi{background:var(--beige);border-radius:8px;border:1px solid var(--beige3);padding:14px}
+.m7-stars{color:var(--gold);font-size:11px;letter-spacing:2px;margin-bottom:6px}
+.m7-quote{font-family:'Cormorant Garamond',serif;font-size:14px;line-height:1.55;color:var(--ink);font-style:italic;margin-bottom:8px}
+.m7-author{font-size:10px;color:#9a98b0;font-family:'Inter',sans-serif}
+
+/* ============ M8 ============ */
+.m8{background:var(--white);border:1px solid var(--beige3)}
+.m8-band{background:var(--gold);padding:7px 32px;display:flex;justify-content:center;gap:24px}
+.m8-band-t{font-size:10px;letter-spacing:.1em;color:var(--ink);font-family:'Inter',sans-serif}
+.m8 .logo-serif{color:var(--ink);font-size:18px}
+.m8 .logo-serif span{color:var(--gold)}
+.m8-body{display:flex;min-height:280px}
+.m8-text{flex:1;background:var(--beige);padding:44px 32px;display:flex;flex-direction:column;justify-content:center}
+.m8-h1{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;line-height:1.2;color:var(--ink);margin-bottom:14px}
+.m8-h1 span{color:var(--gold);border-bottom:1px solid var(--gold)}
+.m8-desc{font-size:12px;line-height:1.7;color:#5a5880;margin-bottom:22px;max-width:300px;font-family:'Inter',sans-serif}
+.m8-sidebar{width:230px;background:var(--ink);padding:30px 22px;display:flex;flex-direction:column}
+.m8-s-title{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-family:'Inter',sans-serif}
+.m8-loc{margin-bottom:20px}
+.m8-loc-name{font-size:13px;font-weight:500;color:var(--beige);font-family:'Inter',sans-serif}
+.m8-loc-addr{font-size:10px;color:rgba(245,240,232,.35);margin-top:3px;line-height:1.5;font-family:'Inter',sans-serif}
+
+/* ============ M9 ============ */
+.m9{background:var(--ink2)}
+.m9 .nav{border-bottom:1px solid rgba(201,168,76,.1)}
+.m9 .logo-serif{color:var(--gold);font-size:14px;letter-spacing:.18em}
+.m9 .nav-link{color:rgba(245,240,232,.3)}
+.m9-hero{padding:56px 32px;border-bottom:1px solid rgba(201,168,76,.1)}
+.m9-h1{font-family:'Cormorant Garamond',serif;font-size:64px;font-weight:300;line-height:.95;color:var(--beige)}
+.m9-h1 .ital{color:var(--gold);font-style:italic}
+.m9-tagline{font-size:12px;letter-spacing:.08em;color:rgba(245,240,232,.35);margin-top:20px;font-family:'Inter',sans-serif}
+.m9-btns{margin-top:28px;display:flex;gap:12px}
+.m9-row{display:flex}
+.m9-svc{flex:1;padding:22px 24px;border-right:1px solid rgba(201,168,76,.1)}
+.m9-svc:last-child{border-right:none}
+.m9-svc-n{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold)}
+.m9-svc-l{font-size:11px;color:rgba(245,240,232,.4);margin-top:4px;font-family:'Inter',sans-serif}
+
+/* ============ M10 ============ */
+.m10{background:var(--beige2)}
+.m10 .nav{background:var(--ink);padding:18px 28px}
+.m10 .logo-serif{color:var(--gold2);font-size:16px}
+.m10 .nav-link{color:rgba(245,240,232,.35)}
+.m10-body{display:grid;grid-template-columns:1fr 300px;min-height:310px}
+.m10-left{padding:44px 32px;display:flex;flex-direction:column;justify-content:center}
+.m10-h1{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;line-height:1.2;color:var(--ink);margin-bottom:12px}
+.m10-sub{font-size:13px;line-height:1.7;color:#5a5880;margin-bottom:26px;font-family:'Inter',sans-serif}
+.m10-feat{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink2);margin-bottom:10px;font-family:'Inter',sans-serif}
+.m10-check{color:var(--gold);font-size:13px}
+.m10-right{background:var(--ink);padding:30px 24px;display:flex;flex-direction:column;gap:16px;justify-content:center}
+.m10-book-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-family:'Inter',sans-serif}
+.m10-label{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:rgba(245,240,232,.35);margin-bottom:5px;font-family:'Inter',sans-serif}
+.m10-field{background:rgba(255,255,255,.06);border:1px solid rgba(201,168,76,.2);border-radius:6px;padding:10px 14px;color:rgba(245,240,232,.55);font-size:12px;font-family:'Inter',sans-serif}
+.m10-cta{background:var(--gold);color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:13px;border-radius:4px;text-align:center;font-family:'Inter',sans-serif}
+
+/* ============ M11 ============ */
+.m11{background:var(--ink)}
+.m11-banner{background:var(--gold);padding:8px;text-align:center}
+.m11-banner-t{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-family:'Inter',sans-serif}
+.m11 .nav{padding:18px 32px}
+.m11 .logo-serif{color:var(--beige);font-size:18px}
+.m11 .logo-serif span{color:var(--gold)}
+.m11 .nav-link{color:rgba(245,240,232,.35)}
+.m11-body{display:grid;grid-template-columns:1fr 1fr}
+.m11-left{padding:40px 32px}
+.m11-overline{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:flex;align-items:center;gap:12px;font-family:'Inter',sans-serif}
+.m11-ol-line{flex:1;height:1px;background:rgba(201,168,76,.25)}
+.m11-h1{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:300;line-height:1.2;color:var(--beige);margin-bottom:16px}
+.m11-body-text{font-size:12px;line-height:1.7;color:rgba(245,240,232,.45);margin-bottom:24px;font-family:'Inter',sans-serif}
+.m11-right{background:rgba(255,255,255,.03);border-left:1px solid rgba(201,168,76,.1);padding:40px 28px;display:flex;flex-direction:column;justify-content:center}
+.m11-price-label{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;font-family:'Inter',sans-serif}
+.m11-row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(201,168,76,.08)}
+.m11-row:last-child{border-bottom:none}
+.m11-svc-name{font-size:13px;color:rgba(245,240,232,.8);font-family:'Inter',sans-serif}
+.m11-svc-detail{font-size:10px;color:rgba(245,240,232,.3);margin-top:2px;font-family:'Inter',sans-serif}
+.m11-price{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold)}
+
+/* ============ M12 ============ */
+.m12{background:var(--white);border:1px solid var(--beige3);display:flex;min-height:380px}
+.m12-sidebar{width:76px;background:var(--ink);display:flex;flex-direction:column;align-items:center;padding:24px 0}
+.m12-s-logo{font-size:9px;letter-spacing:.2em;writing-mode:vertical-rl;transform:rotate(180deg);text-transform:uppercase;color:var(--gold);margin-bottom:auto;font-family:'Inter',sans-serif}
+.m12-s-links{display:flex;flex-direction:column;gap:22px;align-items:center;margin-bottom:auto}
+.m12-s-link{font-size:9px;writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.1em;text-transform:uppercase;color:rgba(245,240,232,.2);font-family:'Inter',sans-serif}
+.m12-content{flex:1;display:grid;grid-template-rows:auto 1fr}
+.m12-top{background:var(--beige);padding:32px 32px 26px}
+.m12-h1{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;line-height:1.12;color:var(--ink)}
+.m12-h1 em{color:var(--gold);font-style:italic}
+.m12-bottom{display:grid;grid-template-columns:1fr 1fr}
+.m12-q1{background:var(--ink2);padding:26px}
+.m12-q1-label{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;font-family:'Inter',sans-serif}
+.m12-q1-text{font-size:12px;line-height:1.65;color:rgba(245,240,232,.5);font-family:'Inter',sans-serif}
+.m12-q2{background:var(--beige2);padding:26px}
+.m12-q2-title{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--ink);margin-bottom:14px}
+.m12-q2-item{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--ink3);margin-bottom:10px;font-family:'Inter',sans-serif}
+
+/* ============ M13 ============ */
+.m13{background:var(--ink)}
+.m13-topbar{display:flex;justify-content:space-between;padding:12px 28px;border-bottom:1px solid rgba(201,168,76,.15)}
+.m13-topbar-t{font-size:10px;letter-spacing:.1em;color:rgba(245,240,232,.3);font-family:'Inter',sans-serif}
+.m13-topbar-t.g{color:var(--gold)}
+.m13-center{text-align:center;padding:28px 0 0}
+.m13-c1{font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:rgba(201,168,76,.3);font-family:'Inter',sans-serif;margin-bottom:8px}
+.m13-main{font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:300;color:var(--beige)}
+.m13-rmt{font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-top:6px;font-family:'Inter',sans-serif}
+.m13-div{width:80%;height:1px;background:rgba(201,168,76,.2);margin:18px auto}
+.m13-stats{display:grid;grid-template-columns:repeat(3,1fr);padding:0 20px 28px}
+.m13-stat{text-align:center;padding:16px;border-right:1px solid rgba(201,168,76,.1)}
+.m13-stat:last-child{border-right:none}
+.m13-stat-n{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--gold)}
+.m13-stat-l{font-size:10px;letter-spacing:.08em;color:rgba(245,240,232,.3);margin-top:4px;font-family:'Inter',sans-serif}
+.m13-svcs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;padding:0 28px 28px}
+.m13-svc-t{font-size:11px;letter-spacing:.1em;color:rgba(245,240,232,.35);font-family:'Inter',sans-serif}
+.m13-cta-bar{background:var(--gold);padding:16px;text-align:center}
+.m13-cta-t{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-family:'Inter',sans-serif}
+
+/* ============ M14 ============ */
+.m14{background:var(--beige)}
+.m14 .nav{background:var(--ink);padding:18px 28px}
+.m14 .logo-serif{color:var(--gold2);font-size:16px}
+.m14 .nav-link{color:rgba(245,240,232,.4)}
+.m14-hero{padding:36px 28px 22px}
+.m14-tag{display:inline-flex;align-items:center;gap:6px;background:var(--gold3);border:1px solid var(--gold);color:var(--ink);font-size:10px;letter-spacing:.1em;padding:5px 14px;border-radius:20px;margin-bottom:16px;font-family:'Inter',sans-serif}
+.m14-h1{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;line-height:1.18;color:var(--ink);margin-bottom:10px}
+.m14-sub{font-size:12px;line-height:1.7;color:#5a5880;margin-bottom:22px;max-width:450px;font-family:'Inter',sans-serif}
+.m14-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 28px 30px}
+.m14-card{background:var(--white);border:1px solid var(--beige3);border-radius:10px;padding:18px}
+.m14-card.dark{background:var(--ink2);border-color:var(--ink2)}
+.m14-card-icon{font-size:20px;color:var(--gold);margin-bottom:10px}
+.m14-card-name{font-size:12px;font-weight:500;color:var(--ink2);font-family:'Inter',sans-serif}
+.m14-card.dark .m14-card-name{color:var(--beige)}
+.m14-card-sub{font-size:10px;color:#9a98b0;margin-top:3px;font-family:'Inter',sans-serif}
+.m14-card.dark .m14-card-sub{color:rgba(245,240,232,.35)}
+
+/* ============ M15 ============ */
+.m15{background:var(--ink)}
+.m15 .nav{border-bottom:1px solid rgba(201,168,76,.1)}
+.m15-logo-wrap{display:flex;align-items:center;gap:12px}
+.m15-mark{width:30px;height:30px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.m15-mark-inner{width:8px;height:8px;background:var(--gold);border-radius:50%}
+.m15 .logo-serif{color:var(--beige);font-size:15px}
+.m15 .logo-serif span{color:var(--gold)}
+.m15 .nav-link{color:rgba(245,240,232,.3)}
+.m15-hero{padding:48px 32px;display:grid;grid-template-columns:1fr 240px;gap:40px;align-items:start}
+.m15-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.m15-ey-line{width:24px;height:1px;background:var(--gold)}
+.m15-ey-text{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-family:'Inter',sans-serif}
+.m15-h1{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:300;line-height:1.1;color:var(--beige);margin-bottom:18px}
+.m15-h1 .g{color:var(--gold)}
+.m15-h1 .ital{font-style:italic;color:rgba(245,240,232,.6)}
+.m15-body{font-size:13px;line-height:1.7;color:rgba(245,240,232,.45);margin-bottom:30px;max-width:380px;font-family:'Inter',sans-serif}
+.m15-btns{display:flex;gap:12px;margin-bottom:36px}
+.m15-stats{display:flex;gap:32px;padding-top:26px;border-top:1px solid rgba(201,168,76,.12)}
+.m15-stat-n{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--gold)}
+.m15-stat-l{font-size:10px;letter-spacing:.06em;color:rgba(245,240,232,.3);margin-top:2px;font-family:'Inter',sans-serif}
+.m15-right{display:flex;flex-direction:column;gap:10px}
+.m15-r-label{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;font-family:'Inter',sans-serif}
+.m15-loc{background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.15);border-radius:10px;padding:14px}
+.m15-loc-name{font-size:13px;font-weight:500;color:var(--beige);margin-bottom:4px;font-family:'Inter',sans-serif}
+.m15-loc-addr{font-size:10px;color:rgba(245,240,232,.3);line-height:1.5;font-family:'Inter',sans-serif}
+.m15-amb{background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.3);border-radius:10px;padding:14px;margin-top:4px}
+.m15-amb-label{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;font-family:'Inter',sans-serif}
+.m15-amb-text{font-size:11px;line-height:1.55;color:rgba(245,240,232,.5);font-family:'Inter',sans-serif}
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Ladie Ramos · RMT</h1>
+  <p>Homepage Mockups — Indigo · Beige · Gold</p>
+  <div class="divider"></div>
+</div>
+
+<!-- 01 -->
+<div class="wrap">
+  <div class="tag">01 — Dark indigo flagship</div>
+  <div class="card m1">
+    <div class="nav m1-nav">
+      <div class="logo-serif m1" style="color:var(--gold);font-size:16px;font-family:'Cormorant Garamond',serif;letter-spacing:.1em">Ladie Ramos · RMT</div>
+      <div class="nav-links">
+        <span class="nav-link m1 act">Home</span>
+        <span class="nav-link m1">Services</span>
+        <span class="nav-link m1">About</span>
+        <span class="nav-link m1">Locations</span>
+      </div>
+      <div class="btn-g">Book Now</div>
+    </div>
+    <div class="m1-hero">
+      <div>
+        <div class="m1-eyebrow">Registered Massage Therapist</div>
+        <div class="m1-h1">Healing touch for <em>every stage</em> of life</div>
+        <div class="m1-sub">Prenatal, postnatal, infant, pediatric &amp; therapeutic care — backed by 12 years of clinical expertise across Ontario.</div>
+        <div class="m1-btns">
+          <div class="btn-g">Book a Session</div>
+          <div class="btn-ol">View Services</div>
+        </div>
+      </div>
+      <div class="m1-stats">
+        <div class="m1-stat"><div class="m1-stat-n">12+</div><div class="m1-stat-l">Years Experience</div></div>
+        <div class="m1-rule"></div>
+        <div class="m1-stat"><div class="m1-stat-n">7</div><div class="m1-stat-l">Certifications</div></div>
+        <div class="m1-rule"></div>
+        <div class="m1-stat"><div class="m1-stat-n">2</div><div class="m1-stat-l">Clinic Locations</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 02 -->
+<div class="wrap">
+  <div class="tag">02 — Beige centered hero</div>
+  <div class="card m2">
+    <div class="nav" style="background:var(--beige);border-bottom:1px solid var(--beige3)">
+      <div style="font-family:'Cormorant Garamond',serif;color:var(--ink);font-size:16px;letter-spacing:.1em">Ladie Ramos · RMT</div>
+      <div class="nav-links">
+        <span class="nav-link" style="color:rgba(45,43,107,.5)">Services</span>
+        <span class="nav-link" style="color:rgba(45,43,107,.5)">About</span>
+        <span class="nav-link" style="color:rgba(45,43,107,.5)">Workshops</span>
+      </div>
+      <div class="btn-ink">Book Now</div>
+    </div>
+    <div class="m2-body">
+      <div class="m2-badge">✦ Registered Massage Therapist ✦</div>
+      <div class="m2-h1">Compassionate care<br>for the <em>whole family</em></div>
+      <div class="m2-sub">From newborns to athletes — evidence-informed massage therapy tailored to your unique stage of life.</div>
+      <div class="m2-btns">
+        <div class="btn-ink">Book Your Treatment</div>
+        <div class="btn-ol-dark">Explore Services</div>
+      </div>
+    </div>
+    <div class="m2-bar">
+      <div class="m2-bar-item"><div class="m2-bar-n">$75</div><div class="m2-bar-l">Infant Massage</div></div>
+      <div class="m2-bar-item"><div class="m2-bar-n">$135</div><div class="m2-bar-l">60 min Essential</div></div>
+      <div class="m2-bar-item"><div class="m2-bar-n">$185</div><div class="m2-bar-l">⭐ 90 min Comprehensive</div></div>
+      <div class="m2-bar-item"><div class="m2-bar-n">$245</div><div class="m2-bar-l">✨ 120 min Ultimate</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 03 -->
+<div class="wrap">
+  <div class="tag">03 — Split photo + credentials</div>
+  <div class="card m3">
+    <div class="m3-left">
+      <div class="m3-photo"><div class="m3-photo-label">Photo</div></div>
+      <div class="m3-namecard">
+        <div class="m3-name">Ladie Ramos</div>
+        <div class="m3-title">RMT · 12 Years Clinical Experience</div>
+      </div>
+    </div>
+    <div class="m3-right">
+      <div class="m3-eyebrow">Brampton &amp; Orangeville, Ontario</div>
+      <div class="m3-h1">Your trusted family massage therapist</div>
+      <div class="m3-body">Specialized in perinatal, pediatric, and family-centered care. Every session is thoughtfully tailored to your goals, comfort, and stage of life.</div>
+      <div class="m3-pills">
+        <span class="m3-pill">Prenatal</span><span class="m3-pill">Postnatal</span><span class="m3-pill">Infant Care</span><span class="m3-pill">Athletic Recovery</span><span class="m3-pill">Craniosacral</span>
+      </div>
+      <div class="btn-g">Book Now</div>
+    </div>
+  </div>
+</div>
+
+<!-- 04 -->
+<div class="wrap">
+  <div class="tag">04 — Minimal luxury + service cards</div>
+  <div class="card m4">
+    <div class="m4-top-bar"></div>
+    <div class="nav" style="padding:22px 36px;background:var(--beige)">
+      <div class="m4-logo-wrap">
+        <div class="logo-serif" style="font-family:'Cormorant Garamond',serif;color:var(--ink);font-size:20px;letter-spacing:.06em">Ladie Ramos</div>
+        <div class="sub" style="font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:2px;font-family:'Inter',sans-serif">Registered Massage Therapist</div>
+      </div>
+      <div style="display:flex;gap:20px;align-items:center">
+        <span class="nav-link" style="color:rgba(45,43,107,.5)">Services</span>
+        <span class="nav-link" style="color:rgba(45,43,107,.5)">About</span>
+        <span class="nav-link" style="color:rgba(45,43,107,.5)">Book</span>
+        <div class="btn-ink">Reserve</div>
+      </div>
+    </div>
+    <div class="m4-hero" style="background:var(--beige)">
+      <div class="m4-text">
+        <div class="gold-line" style="margin-bottom:20px"></div>
+        <div class="m4-h1">Therapeutic massage with purpose &amp; precision</div>
+        <div class="m4-sub">Evidence-informed care for infants, families, and athletes. Two convenient Ontario locations.</div>
+        <div class="btn-g">Schedule a Visit</div>
+      </div>
+      <div class="m4-svcs">
+        <div class="m4-svc"><div class="gold-dot" style="margin-bottom:6px"></div><div class="m4-svc-name">Prenatal Massage</div><div class="m4-svc-price">From $95</div></div>
+        <div class="m4-svc"><div class="gold-dot" style="margin-bottom:6px"></div><div class="m4-svc-name">Infant Therapy</div><div class="m4-svc-price">From $75</div></div>
+        <div class="m4-svc"><div class="gold-dot" style="margin-bottom:6px"></div><div class="m4-svc-name">Athletic Recovery</div><div class="m4-svc-price">From $115</div></div>
+        <div class="m4-svc"><div class="gold-dot" style="margin-bottom:6px"></div><div class="m4-svc-name">Full Body Treatment</div><div class="m4-svc-price">From $185</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 05 -->
+<div class="wrap">
+  <div class="tag">05 — Dark service card grid</div>
+  <div class="card m5">
+    <div class="m5-header">
+      <div class="m5-logo">✦ Ladie Ramos · RMT ✦</div>
+      <div class="m5-h1">Where healing meets <em>expertise</em></div>
+      <div class="m5-sub">Specialized massage therapy for every body, every age</div>
+    </div>
+    <div class="m5-grid">
+      <div class="m5-card feat"><div class="m5-card-icon">♥</div><div class="m5-card-title">Prenatal &amp; Postnatal</div><div class="m5-card-desc">Expert support through pregnancy, birth prep, and postpartum recovery.</div></div>
+      <div class="m5-card"><div class="m5-card-icon">◎</div><div class="m5-card-title">Infant &amp; Pediatric</div><div class="m5-card-desc">Safe, age-appropriate therapy for newborns through teens.</div></div>
+      <div class="m5-card"><div class="m5-card-icon">⚡</div><div class="m5-card-title">Athletic Recovery</div><div class="m5-card-desc">Performance, mobility, and injury prevention for active individuals.</div></div>
+      <div class="m5-card"><div class="m5-card-icon">✧</div><div class="m5-card-title">Craniosacral Therapy</div><div class="m5-card-desc">Gentle, precise work for nervous system support and deep relief.</div></div>
+      <div class="m5-card"><div class="m5-card-icon">⌘</div><div class="m5-card-title">Workshops &amp; Education</div><div class="m5-card-desc">Infant massage, labour prep, and couples connection classes.</div></div>
+      <div class="m5-card"><div class="m5-card-icon">⊕</div><div class="m5-card-title">Mobile Therapy</div><div class="m5-card-desc">In-home care for families who need added convenience.</div></div>
+    </div>
+    <div style="text-align:center;padding-bottom:40px"><div class="btn-g">Book Your Session</div></div>
+  </div>
+</div>
+
+<!-- 06 -->
+<div class="wrap">
+  <div class="tag">06 — Hero + floating pricing bar</div>
+  <div class="card m6">
+    <div class="m6-hero">
+      <div class="nav" style="padding:0 0 36px;background:transparent">
+        <div style="font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:16px;letter-spacing:.1em">Ladie Ramos · RMT</div>
+        <div class="btn-g">Book Now</div>
+      </div>
+      <div class="m6-h1">Therapeutic care that <em>meets you</em><br>where you are</div>
+      <div class="m6-sub" style="margin-top:12px">Brampton · Orangeville · Mobile Services Available</div>
+    </div>
+    <div class="m6-pricing">
+      <div class="m6-item"><div class="m6-dur">20 min</div><div class="m6-amt">$75</div><div class="m6-tag2">Infant</div></div>
+      <div class="m6-item"><div class="m6-dur">45 min</div><div class="m6-amt">$115</div><div class="m6-tag2">Focused</div></div>
+      <div class="m6-item feat"><div class="m6-dur">90 min</div><div class="m6-amt">$185</div><div class="m6-tag2">⭐ Recommended</div></div>
+      <div class="m6-item"><div class="m6-dur">120 min</div><div class="m6-amt">$245</div><div class="m6-tag2">✨ Ultimate</div></div>
+    </div>
+    <div style="height:22px;background:var(--beige2)"></div>
+  </div>
+</div>
+
+<!-- 07 -->
+<div class="wrap">
+  <div class="tag">07 — Credentials + testimonials</div>
+  <div class="card m7">
+    <div class="nav" style="background:var(--ink);padding:18px 28px">
+      <div style="font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:16px;letter-spacing:.1em">Ladie Ramos · RMT</div>
+      <div style="display:flex;gap:16px;align-items:center">
+        <span class="nav-link" style="color:rgba(245,240,232,.4)">Services</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.4)">About</span>
+        <div class="btn-g" style="font-size:11px;padding:8px 16px">Book</div>
+      </div>
+    </div>
+    <div class="m7-main">
+      <div class="m7-left">
+        <div class="m7-eyebrow">About Ladie</div>
+        <div class="m7-h1">Trusted by families across Ontario</div>
+        <div class="m7-body">Over 12 years of clinical experience. Global Ambassador, Liddle Kidz Foundation. Advanced training in craniosacral, cupping, and reflexology.</div>
+        <div class="m7-cred"><span class="gold-dot"></span>Certified Prenatal Massage Therapist</div>
+        <div class="m7-cred"><span class="gold-dot"></span>Certified Infant &amp; Pediatric Massage Instructor</div>
+        <div class="m7-cred"><span class="gold-dot"></span>Craniosacral Therapist — Upledger Level 1</div>
+        <div class="m7-cred"><span class="gold-dot"></span>Certified Labour Support Provider</div>
+      </div>
+      <div class="m7-right">
+        <div class="m7-rlabel">Client Reviews</div>
+        <div class="m7-testi">
+          <div class="m7-stars">★★★★★</div>
+          <div class="m7-quote">"Ladie has been an absolute gift to our family. Our newborn was colicky and the infant massage completely changed things."</div>
+          <div class="m7-author">— Sarah M., Brampton</div>
+        </div>
+        <div class="m7-testi">
+          <div class="m7-stars">★★★★★</div>
+          <div class="m7-quote">"The prenatal sessions helped me through the final trimester. I felt so supported."</div>
+          <div class="m7-author">— Jessica R., Orangeville</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 08 -->
+<div class="wrap">
+  <div class="tag">08 — Gold announcement band + location sidebar</div>
+  <div class="card m8">
+    <div class="m8-band">
+      <span class="m8-band-t">Now accepting new clients</span>
+      <span class="m8-band-t">·</span>
+      <span class="m8-band-t">Brampton &amp; Orangeville</span>
+      <span class="m8-band-t">·</span>
+      <span class="m8-band-t">Mobile therapy available</span>
+    </div>
+    <div class="nav" style="background:var(--white);padding:20px 32px">
+      <div style="font-family:'Cormorant Garamond',serif;color:var(--ink);font-size:18px;letter-spacing:.06em">Ladie <span style="color:var(--gold)">Ramos</span> · RMT</div>
+      <div style="display:flex;gap:16px">
+        <span class="nav-link" style="color:#5a5880">Services</span>
+        <span class="nav-link" style="color:#5a5880">About</span>
+        <span class="nav-link" style="color:#5a5880">Workshops</span>
+      </div>
+      <div class="btn-ink">Book Online</div>
+    </div>
+    <div class="m8-body">
+      <div class="m8-text">
+        <div class="m8-h1">Specialized massage <span>therapy</span> for your whole family</div>
+        <div class="m8-desc">Prenatal, postnatal, infant, pediatric, and therapeutic massage. Evidence-informed, compassionate, tailored to you.</div>
+        <div style="display:flex;gap:12px">
+          <div class="btn-ink">Book a Session</div>
+          <div class="btn-ol-dark">Learn More</div>
+        </div>
+      </div>
+      <div class="m8-sidebar">
+        <div class="m8-s-title">Clinic Locations</div>
+        <div class="m8-loc">
+          <div class="m8-loc-name">PT Care Rehab</div>
+          <div class="m8-loc-addr">111 Queen St W, Suite 300<br>Brampton, ON L6Y 2E4</div>
+        </div>
+        <div class="m8-loc">
+          <div class="m8-loc-name">CrossFit Orangeville</div>
+          <div class="m8-loc-addr">207323 ON-9<br>Orangeville, ON L7K 2A2</div>
+        </div>
+        <div class="btn-g" style="margin-top:auto;text-align:center;width:100%">Get Directions</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 09 -->
+<div class="wrap">
+  <div class="tag">09 — Bold editorial typography</div>
+  <div class="card m9">
+    <div class="nav" style="background:var(--ink2);padding:20px 32px;border-bottom:1px solid rgba(201,168,76,.1)">
+      <div style="font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:14px;letter-spacing:.18em">Ladie Ramos · RMT</div>
+      <div style="display:flex;gap:20px">
+        <span class="nav-link" style="color:rgba(245,240,232,.3)">Services</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.3)">About</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.3)">Book</span>
+      </div>
+      <div class="btn-g">Reserve</div>
+    </div>
+    <div class="m9-hero">
+      <div class="m9-h1">Therapeutic<br>massage<br><span class="ital">reimagined.</span></div>
+      <div class="m9-tagline">Perinatal · Pediatric · Athletic Recovery · Family Wellness</div>
+      <div class="m9-btns">
+        <div class="btn-g">Book Now</div>
+        <div class="btn-ol">Our Services</div>
+      </div>
+    </div>
+    <div class="m9-row">
+      <div class="m9-svc"><div class="m9-svc-n">$75</div><div class="m9-svc-l">Infant Massage</div></div>
+      <div class="m9-svc"><div class="m9-svc-n">$135</div><div class="m9-svc-l">60 min Essential</div></div>
+      <div class="m9-svc"><div class="m9-svc-n">$185</div><div class="m9-svc-l">90 min Comprehensive</div></div>
+      <div class="m9-svc"><div class="m9-svc-n">$245</div><div class="m9-svc-l">120 min Ultimate</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 10 -->
+<div class="wrap">
+  <div class="tag">10 — Inline booking widget</div>
+  <div class="card m10">
+    <div class="nav" style="background:var(--ink);padding:18px 28px">
+      <div style="font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:16px;letter-spacing:.1em">Ladie Ramos · RMT</div>
+      <div style="display:flex;gap:16px">
+        <span class="nav-link" style="color:rgba(245,240,232,.35)">Services</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.35)">About</span>
+      </div>
+    </div>
+    <div class="m10-body">
+      <div class="m10-left">
+        <div class="m10-h1">Ready to feel better?</div>
+        <div class="m10-sub">Book your session online in minutes. Same-week appointments available at both clinic locations.</div>
+        <div class="m10-feat"><span class="m10-check">✦</span>Prenatal &amp; Postnatal Care</div>
+        <div class="m10-feat"><span class="m10-check">✦</span>Infant &amp; Pediatric Therapy</div>
+        <div class="m10-feat"><span class="m10-check">✦</span>Athletic Recovery Treatments</div>
+        <div class="m10-feat"><span class="m10-check">✦</span>Mobile Therapy Available</div>
+      </div>
+      <div class="m10-right">
+        <div class="m10-book-title">Book a Session</div>
+        <div><div class="m10-label">Service</div><div class="m10-field">Essential Treatment — 60 min</div></div>
+        <div><div class="m10-label">Location</div><div class="m10-field">PT Care Rehab, Brampton</div></div>
+        <div><div class="m10-label">Preferred Date</div><div class="m10-field">Select a date...</div></div>
+        <div class="m10-cta">Check Availability</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 11 -->
+<div class="wrap">
+  <div class="tag">11 — Gold banner + price list</div>
+  <div class="card m11">
+    <div class="m11-banner"><div class="m11-banner-t">Now Accepting New Clients — Brampton &amp; Orangeville, Ontario</div></div>
+    <div class="nav" style="background:var(--ink);padding:18px 32px">
+      <div style="font-family:'Cormorant Garamond',serif;color:var(--beige);font-size:18px;letter-spacing:.06em">Ladie <span style="color:var(--gold)">Ramos</span></div>
+      <div style="display:flex;gap:20px;align-items:center">
+        <span class="nav-link" style="color:rgba(245,240,232,.35)">Services</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.35)">About</span>
+        <div class="btn-g" style="font-size:11px;padding:8px 18px">Book Now</div>
+      </div>
+    </div>
+    <div class="m11-body">
+      <div class="m11-left">
+        <div class="m11-overline"><span>Registered Massage Therapist</span><div class="m11-ol-line"></div></div>
+        <div class="m11-h1">Family-centered care from birth to recovery</div>
+        <div class="m11-body-text">12+ years of clinical expertise in perinatal, pediatric, and therapeutic massage. Two Ontario clinic locations, plus mobile services.</div>
+        <div class="btn-g">Book Your Session</div>
+      </div>
+      <div class="m11-right">
+        <div class="m11-price-label">Treatments &amp; Pricing</div>
+        <div class="m11-row"><div><div class="m11-svc-name">Infant Massage</div><div class="m11-svc-detail">20 min</div></div><div class="m11-price">$75</div></div>
+        <div class="m11-row"><div><div class="m11-svc-name">Targeted Relief</div><div class="m11-svc-detail">30 min</div></div><div class="m11-price">$95</div></div>
+        <div class="m11-row" style="border-color:rgba(201,168,76,.25)"><div><div class="m11-svc-name">⭐ Comprehensive</div><div class="m11-svc-detail">90 min · Most Recommended</div></div><div class="m11-price">$185</div></div>
+        <div class="m11-row" style="border:none"><div><div class="m11-svc-name">✨ Ultimate Recovery</div><div class="m11-svc-detail">120 min</div></div><div class="m11-price">$245</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 12 -->
+<div class="wrap">
+  <div class="tag">12 — Vertical sidebar navigation</div>
+  <div class="card m12">
+    <div class="m12-sidebar">
+      <div class="m12-s-logo">Ladie Ramos · RMT</div>
+      <div class="m12-s-links">
+        <span class="m12-s-link">Services</span>
+        <span class="m12-s-link">About</span>
+        <span class="m12-s-link">Book</span>
+      </div>
+      <div class="btn-g" style="writing-mode:vertical-rl;transform:rotate(180deg);font-size:9px;padding:12px 8px;border-radius:3px;margin-top:auto">Reserve</div>
+    </div>
+    <div class="m12-content">
+      <div class="m12-top">
+        <div class="m12-h1">Healing for every <em>chapter</em><br>of family life</div>
+      </div>
+      <div class="m12-bottom">
+        <div class="m12-q1">
+          <div class="m12-q1-label">About Ladie</div>
+          <div class="m12-q1-text">Registered Massage Therapist with 12+ years experience. Global Ambassador, Liddle Kidz Foundation. Specializing in perinatal, pediatric, and family wellness.</div>
+        </div>
+        <div class="m12-q2">
+          <div class="m12-q2-title">Specializations</div>
+          <div class="m12-q2-item"><span class="gold-dot"></span>Prenatal &amp; Postnatal Massage</div>
+          <div class="m12-q2-item"><span class="gold-dot"></span>Infant &amp; Pediatric Therapy</div>
+          <div class="m12-q2-item"><span class="gold-dot"></span>Craniosacral Therapy</div>
+          <div class="m12-q2-item"><span class="gold-dot"></span>Athletic Recovery</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 13 -->
+<div class="wrap">
+  <div class="tag">13 — Magazine cover / masthead</div>
+  <div class="card m13">
+    <div class="m13-topbar">
+      <span class="m13-topbar-t">Brampton &amp; Orangeville, Ontario</span>
+      <span class="m13-topbar-t g">Now Accepting New Clients</span>
+      <span class="m13-topbar-t">All prices subject to HST</span>
+    </div>
+    <div class="m13-center">
+      <div class="m13-c1">✦ — ✦ — ✦</div>
+      <div class="m13-main">Ladie Ramos</div>
+      <div class="m13-rmt">Registered Massage Therapist</div>
+    </div>
+    <div class="m13-div"></div>
+    <div class="m13-stats">
+      <div class="m13-stat"><div class="m13-stat-n">12+</div><div class="m13-stat-l">Years Clinical Experience</div></div>
+      <div class="m13-stat"><div class="m13-stat-n">7</div><div class="m13-stat-l">Advanced Certifications</div></div>
+      <div class="m13-stat"><div class="m13-stat-n">2</div><div class="m13-stat-l">Ontario Locations</div></div>
+    </div>
+    <div class="m13-div"></div>
+    <div class="m13-svcs">
+      <span class="m13-svc-t">Prenatal &amp; Postnatal</span>
+      <span style="color:rgba(201,168,76,.3)">·</span>
+      <span class="m13-svc-t">Infant &amp; Pediatric</span>
+      <span style="color:rgba(201,168,76,.3)">·</span>
+      <span class="m13-svc-t">Athletic Recovery</span>
+      <span style="color:rgba(201,168,76,.3)">·</span>
+      <span class="m13-svc-t">Family Wellness</span>
+    </div>
+    <div class="m13-cta-bar"><div class="m13-cta-t">Book Your Session Today</div></div>
+  </div>
+</div>
+
+<!-- 14 -->
+<div class="wrap">
+  <div class="tag">14 — Services spotlight grid</div>
+  <div class="card m14">
+    <div class="nav" style="background:var(--ink);padding:18px 28px">
+      <div style="font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:16px;letter-spacing:.1em">Ladie Ramos · RMT</div>
+      <div style="display:flex;gap:16px;align-items:center">
+        <span class="nav-link" style="color:rgba(245,240,232,.4)">Services</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.4)">About</span>
+        <div class="btn-g" style="font-size:11px;padding:8px 16px">Book Now</div>
+      </div>
+    </div>
+    <div class="m14-hero">
+      <div class="m14-tag">✦ Ontario's Family RMT</div>
+      <div class="m14-h1">Care designed for your life stage</div>
+      <div class="m14-sub">From newborns to CrossFit athletes, every treatment is individually crafted for your body's unique needs.</div>
+      <div class="btn-ink" style="margin-bottom:6px">View All Services</div>
+    </div>
+    <div class="m14-cards">
+      <div class="m14-card dark"><div class="m14-card-icon" style="color:var(--gold2)">♥</div><div class="m14-card-name">Prenatal Care</div><div class="m14-card-sub">Pregnancy support</div></div>
+      <div class="m14-card"><div class="m14-card-icon">◎</div><div class="m14-card-name">Infant Therapy</div><div class="m14-card-sub">Birth to 18 months</div></div>
+      <div class="m14-card"><div class="m14-card-icon">⚡</div><div class="m14-card-name">Athletic Recovery</div><div class="m14-card-sub">Performance focus</div></div>
+      <div class="m14-card dark"><div class="m14-card-icon" style="color:var(--gold2)">✧</div><div class="m14-card-name">Family Wellness</div><div class="m14-card-sub">All ages welcome</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 15 -->
+<div class="wrap">
+  <div class="tag">15 — Full luxury immersive</div>
+  <div class="card m15">
+    <div class="nav" style="background:var(--ink);padding:20px 32px;border-bottom:1px solid rgba(201,168,76,.1)">
+      <div class="m15-logo-wrap">
+        <div class="m15-mark"><div class="m15-mark-inner"></div></div>
+        <div style="font-family:'Cormorant Garamond',serif;color:var(--beige);font-size:15px;letter-spacing:.12em">Ladie <span style="color:var(--gold)">Ramos</span> · RMT</div>
+      </div>
+      <div style="display:flex;gap:20px">
+        <span class="nav-link" style="color:rgba(245,240,232,.3)">Services</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.3)">About</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.3)">Workshops</span>
+        <span class="nav-link" style="color:rgba(245,240,232,.3)">Contact</span>
+      </div>
+      <div class="btn-g">Book a Session</div>
+    </div>
+    <div class="m15-hero">
+      <div>
+        <div class="m15-eyebrow"><div class="m15-ey-line"></div><div class="m15-ey-text">Registered Massage Therapist · Ontario</div></div>
+        <div class="m15-h1">Compassionate care<br>for <span class="g">every body,</span><br><span class="ital">every stage of life</span></div>
+        <div class="m15-body">Specialized in perinatal, pediatric, and family-centered massage therapy — backed by 12 years of clinical expertise and advanced certifications in infant, prenatal, craniosacral, and athletic care.</div>
+        <div class="m15-btns">
+          <div class="btn-g">Book Your Session</div>
+          <div class="btn-ol">Explore Services</div>
+        </div>
+        <div class="m15-stats">
+          <div><div class="m15-stat-n">12+</div><div class="m15-stat-l">Years Experience</div></div>
+          <div><div class="m15-stat-n">7+</div><div class="m15-stat-l">Certifications</div></div>
+          <div><div class="m15-stat-n">2</div><div class="m15-stat-l">Clinic Locations</div></div>
+        </div>
+      </div>
+      <div class="m15-right">
+        <div class="m15-r-label">Find a Location</div>
+        <div class="m15-loc"><div class="m15-loc-name">PT Care Rehab — Brampton</div><div class="m15-loc-addr">111 Queen St W, Suite 300<br>Brampton, ON L6Y 2E4</div></div>
+        <div class="m15-loc"><div class="m15-loc-name">CrossFit Orangeville</div><div class="m15-loc-addr">207323 ON-9<br>Orangeville, ON L7K 2A2</div></div>
+        <div class="m15-amb"><div class="m15-amb-label">✦ Global Ambassador</div><div class="m15-amb-text">Liddle Kidz Foundation — Advanced pediatric massage therapy &amp; complex care training.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
